@@ -1,0 +1,17 @@
+{
+  "app": "Cookie Clicker",
+  "versions": [
+    {
+      "version": "1.1",
+      "notes": [
+        "Introduces a leaderboard where you can fight to claim the top spot!"
+      ]
+    },
+    {
+      "version": "1.0",
+      "notes": [
+        "The app officially launched."
+      ]
+    }
+  ]
+}
