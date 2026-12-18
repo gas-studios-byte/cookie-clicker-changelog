@@ -3,6 +3,18 @@
   "app": "Cookie Clicker",
   "versions": [
     {
+      "version": "1.7",
+      "date": "To Be Announced",
+      "notes": [
+        "Introduces Seasons.",
+        "Added Rebirth III and Rebirth IV.",
+        "Added a new Prosperity System.",
+        "Added a new Customization System.",
+        "Added a new Cosmetics Shop where you can buy different cosmetics for your game!.",
+        "Added a new Feedback System."
+      ]
+    },
+    {
       "version": "1.6.2",
       "date": "Dec 19, 2026",
       "notes": [
