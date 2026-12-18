@@ -1,77 +1,67 @@
 
 {
-  "game": "Cookie Clicker",
-  "latest_version": "1.6.2",
-  "download_url": "",
-  "releases": [
+  "app": "Cookie Clicker",
+  "versions": [
     {
       "version": "1.6.2",
       "date": "Dec 18, 2026",
       "notes": [
-        "Introduced a new in-game Changelog page.",
-        "Added individual release-note pages for each version.",
-        "Added online changelog updates.",
-        "Added update notifications for new releases."
+        "Introduced the in-game Changelog page.",
+        "Added individual release-note pages.",
+        "Added online changelog updates and notifications."
       ]
     },
     {
       "version": "1.6.1",
       "date": "Dec 18, 2026",
       "notes": [
-        "Fixed a Prestige I issue that prevented players from accessing the Prestige Shop."
+        "Fixed a Prestige I issue affecting access to the Prestige Shop."
       ]
     },
     {
       "version": "1.6",
       "date": "Dec 17, 2026",
       "notes": [
-        "Overhauled the app's pages.",
-        "Introduced a new Profile System.",
-        "Added Prestige II, introducing a separate currency called Prestige Cookies.",
-        "Prestige Cookies can be exchanged for Prestige Coins.",
-        "Introduced new customization and progression features."
+        "Introduced Prestige II.",
+        "Added Prestige Cookies and Prestige Coins.",
+        "Introduced the Profile and Prosperity systems."
       ]
     },
     {
       "version": "1.5",
       "date": "Dec 13, 2026",
       "notes": [
-        "Added a new Rebirth System.",
-        "Introduced a new Golden Cookie Skin.",
-        "Added new products.",
-        "Introduced a new currency called Prestige Coins."
+        "Introduced the Rebirth System.",
+        "Added Prestige Coins and new cookie skins."
       ]
     },
     {
       "version": "1.4",
       "date": "Dec 10, 2026",
       "notes": [
-        "Introduced new Special Products.",
-        "Expanded the Shop with additional products."
+        "Introduced new Special Products."
       ]
     },
     {
       "version": "1.3.1",
       "date": "Dec 7, 2026",
       "notes": [
-        "Fixed a money glitch that affected gameplay."
+        "Fixed a money glitch."
       ]
     },
     {
       "version": "1.3",
       "date": "Dec 7, 2026",
       "notes": [
-        "Introduced an improved Shop.",
-        "Added the Blue Potion.",
-        "Expanded the available upgrades and products."
+        "Improved the Shop.",
+        "Added new products and potions."
       ]
     },
     {
       "version": "1.2",
       "date": "Dec 6, 2026",
       "notes": [
-        "Introduced the Potion System.",
-        "Added temporary boosts to improve cookie production."
+        "Introduced the Potion System."
       ]
     },
     {
@@ -85,8 +75,7 @@
       "version": "1.0",
       "date": "Dec 2, 2026",
       "notes": [
-        "The app officially launched.",
-        "Introduced the original Cookie Clicker gameplay."
+        "The app officially launched."
       ]
     }
   ]
