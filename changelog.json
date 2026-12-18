@@ -21,14 +21,16 @@
         "Introduced the in-game Changelog page.",
         "Added individual release-note pages.",
         "Added online changelog updates and notifications.",
-        "Renamed Kies Kies Kies to just x3 Kies"
+        "Renamed Kies Kies Kies to just x3 Kies. The original name wasn't intended and I sincerely apologize."
       ]
     },
     {
       "version": "1.6.1",
       "date": "Dec 18, 2026",
       "notes": [
-        "Fixed a Prestige I issue affecting access to the Prestige Shop."
+        "Fixed a Prestige I issue affecting access to the Prestige Shop.",
+        "Added 4 new Special Products in the Main Shop menu.",
+        "Hello ebribadi."
       ]
     },
     {
