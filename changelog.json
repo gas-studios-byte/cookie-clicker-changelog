@@ -4,11 +4,12 @@
   "versions": [
     {
       "version": "1.6.2",
-      "date": "Dec 18, 2026",
+      "date": "Dec 19, 2026",
       "notes": [
         "Introduced the in-game Changelog page.",
         "Added individual release-note pages.",
-        "Added online changelog updates and notifications."
+        "Added online changelog updates and notifications.",
+        "Renamed Kies Kies Kies to just x3 Kies"
       ]
     },
     {
