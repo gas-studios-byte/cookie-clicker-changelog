@@ -7,11 +7,20 @@
       "date": "To Be Announced",
       "notes": [
         "Introduces Seasons.",
-        "Added Rebirth III and Rebirth IV.",
         "Added a new Prosperity System.",
         "Added a new Customization System.",
         "Added a new Cosmetics Shop where you can buy different cosmetics for your game!.",
         "Added a new Feedback System."
+      ]
+    },
+   {
+      "version": "1.6.3",
+      "date": "December 20, 2026",
+      "notes": [
+        "",
+        "Added Rebirth III and Rebirth IV.",
+        "Added new products in the main shop.",
+        "Made UI Improvements."
       ]
     },
     {
