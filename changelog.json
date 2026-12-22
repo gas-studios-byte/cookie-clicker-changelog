@@ -10,6 +10,13 @@
       ]
     },
     {
+      "version": "1.6.4.1",
+      "date": "Dec 23, 2026",
+      "notes": [
+        "Added the missing Matrix Cookie."
+      ]
+   },
+   {
       "version": "1.6.4",
       "date": "Dec 23, 2026",
       "notes": [
@@ -20,6 +27,17 @@
       ]
    },
    {
+      "version": "1.6.3",
+      "date": "Dec 20, 2026",
+      "notes": [
+        "",
+        "Added Rebirth III, Rebirth IV, and Rebirth V.",
+        "Added new products in the main shop.",
+        "Made UI Improvements.",
+        "Added a new Feedback System."
+      ]
+    },
+    {
       "version": "1.6.3",
       "date": "Dec 20, 2026",
       "notes": [
